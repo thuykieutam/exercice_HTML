@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice Formulaire</title>
+</head>
+<body> 
+    <form method="post">
+
+        <fieldset>
+        <legend>Info personnelles :</legend>
+        <div>
+            <label for="prenom"> Prénom :</label>
+            <input type="text" id="prenom" minlength="2" maxlength="20" placeholder="Ex Jacques"> 
+        </div>
+
+        <div>
+            <label for="nom"> Nom :</label>
+            <input type="text" id="nom" minlength="2" maxlength="20" placeholder="Ex Dubois">
+        </div>
+
+        <div>
+            <label for="email">E-mail :</label>
+            <input type="text" id="email" placeholder="Ex monMail@FAI.com">
+        </div>
+
+        <div>
+            <label for="tel"> Numéro :</label>
+            <input type="tel" name="" id="tel" placeholder="Ex 00 11 22 33 44">
+        </div>
+
+        <div>
+            <label for="password"> Mot de passe</label>
+            <input type="password" name="password" id="password" maxlength="30" minlength="8" placeholder="Ex P@ssWo4d">
+        </div>
+
+        <div>
+            <label for="age"> Âge: </label>
+            <input type="number" id="age" placeholder="Ex 15">
+        </div>
+
+        <div>
+            <label for="commentaire"> Laisser un commentaire :</label>
+            <textarea name="text" id="commentaire" placeholder="J'adore ce que vous faites" rows="10" cols="70"></textarea>
+        </div>
+
+        <div>
+            <label for="date"> Date de mon commentaire</label>
+            <input type="date" name="date" id="date">
+        </div>
+
+        <div>
+            <label for="photo"> Ma photo</label>
+            <input type="file" name="photo" id="photo" accept=".jpeg, .png, .gif">
+        </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Vous préférez :</legend>
+        <div>
+            <label><input type="checkbox" name="html" checked> Le HTML</label>
+        </div>
+
+        <div>
+            <label><input type="checkbox" name="css">Le CSS</label>
+            
+        </div>
+
+         <div>
+            <label><input type="checkbox" name="javascript">Le JavaScript</label>  
+        </div>
+
+        <div>
+            <label><input type="checkbox" name="Ne rien faire">Ne rien faire</label>  
+        </div>
+    </fieldset>
+
+    </form>
+
+</body>
+</html>

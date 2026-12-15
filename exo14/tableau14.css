@@ -1,0 +1,19 @@
+table{
+    border: solid rgb(0, 0, 0);
+    border-collapse : collapse;
+}
+th,td{
+    border: solid black 1px;
+}
+th{
+    background: grey;
+    font-style: oblique;
+}
+caption{
+    font-size: larger;
+    text-decoration:underline;
+    color: brown;
+}
+tr:nth-child(2n+2){
+    background-color: rgb(176, 230, 230);
+}
