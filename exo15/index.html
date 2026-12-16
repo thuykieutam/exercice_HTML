@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="exo15.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercice Formulaire</title>
@@ -76,6 +77,61 @@
         </div>
     </fieldset>
 
+    <fieldset>
+        <legend> Vous vous levez:</legend>
+        
+        <div>
+            <label><input type="radio" name="radio" id="radio"checked>Le matin</label>
+            
+        </div>
+
+        <div>
+            <label><input type="radio" name="radio" id="radio 2">Le midi</label>
+            
+        </div>
+
+        <div>
+            <label> <input type="radio" name="radio" id="radio 3">Le soir</label>
+        </div>
+
+        <div>
+            <label> <input type="radio" name="radio">En retard!</label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Fin du formulaire</legend>
+
+        <div>
+            <label for="liste">
+                <select id="liste">
+                    <optgroup label="Team Pas encore">
+                        <option>"J'en veux plus"</option>
+                        <option>"C'est super !"</option>
+                    </optgroup>
+
+                    <optgroup label="Team Oula">
+                        <option>"J'en ai marre"</option>
+                        <option>"Pitié !"</option>
+                    </optgroup>
+
+                </select> Vous en avez assez ?</label>   
+        </div>
+
+        <div>
+            <input type="button" value="Envoyer" >
+            <input type="button" value="Reset">
+        </div>
+    </fieldset>
+
+    <fieldset> 
+        <div> 
+            <legend>Êtes-vous satisfait?</legend>
+            <label ><input type="range" id="satisfaction" name="satisfaction" min="0" max="5" step="1"> </label>
+         </div>
+    </fieldset>
+
+   
     </form>
 
 </body>
