@@ -1,0 +1,27 @@
+p{
+    background-color: lightgrey;
+    border: solid rgb(2, 141, 2);
+}
+p:first-of-type{
+    height: 100px;
+    padding: 20px;
+    margin: 0 ;
+
+}
+p:nth-of-type(2){
+    width: 50%;
+    padding: 1.2em;
+    margin: 20px 5px;
+}
+
+p:last-of-type{
+    height: 200px;
+    width: 200px;
+    padding: -30px;
+    margin: auto;
+}
+body{
+    background-color: rgb(107, 62, 107);
+    margin: 0;
+    padding: 0;
+}

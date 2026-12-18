@@ -1,0 +1,32 @@
+header, footer{
+    text-align: center;
+}
+h1{
+    color: red;
+    text-shadow: 1vh 2vh 2vh black;
+}
+nav a{
+    display: block;
+    color: grey;
+}
+nav a:hover{
+    color: black;
+}
+main{
+    border: 1px solid black;
+}
+body{
+    background-color: yellowgreen;
+}
+h2{
+    text-decoration: underline;
+}
+main img{
+    display: block;
+    margin: 0 auto;
+    border: 1px solid black;
+}
+label{
+    display: block;
+}
+
