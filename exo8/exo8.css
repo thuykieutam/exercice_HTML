@@ -1,0 +1,32 @@
+h1{
+    color: red;
+    font-size: 2em;
+    text-align: center;
+}
+
+h3{
+    color: blue;
+    font-size: 1em;
+}
+
+p.class1{
+    background-color: lightgrey; 
+}
+strong{
+    color: yellowgreen;
+    font-style: normal;
+}
+
+em{
+    text-decoration: underline;
+    font-size: 2em;
+    color: orange;
+}
+p.class2{
+    background-color: pink;
+}
+h3.article2{
+    color: green;
+    text-align: right;
+    text-decoration: underline;
+}

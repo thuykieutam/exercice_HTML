@@ -1,0 +1,88 @@
+
+.tableau{
+    border: solid 3px red;
+    height: 20ch;
+    width: 100ch;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(3,1fr);
+    row-gap: 1em;
+}
+.texte1{
+    background-color: rgb(45, 74, 236);
+    text-align: center;
+    grid-column: 2;
+    grid-row: 2;
+    align-self: stretch;
+
+}
+
+.texte2{
+    background-color: brown;
+    text-align: center;
+    grid-column: 1;
+    grid-row: 1;
+
+}
+.texte3{
+    background-color: rgb(37, 248, 55);
+    text-align: center;
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.tableau1{
+    border: solid 3px red;
+    height: 20ch;
+    width: 100ch;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(3,1fr);
+    row-gap: 1em;
+}
+.texte4{
+    background-color: rgb(39, 53, 182);
+    text-align: center;
+    grid-column: 3;
+    grid-row: 2;
+}
+.texte5{
+    background-color: brown;
+    text-align: center;
+    grid-column: 1;
+    grid-row: 1;
+}
+.texte6{
+    background-color: green;
+    text-align: center;
+    grid-column: 1;
+    grid-row: span 2;
+}
+
+.tableau2{
+    border: solid 3px red;
+    height: 20ch;
+    width: 100ch;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: repeat(3,1fr);
+    row-gap: 1em;
+}
+.texte7{
+    background-color: rgb(39, 53, 182);
+    text-align: center;
+    grid-column: 2;
+    grid-row: 2;
+}
+.texte8{
+    background-color: brown;
+    text-align: center;
+    grid-column: 3;
+    grid-row: span 3;
+}
+.texte9{
+    background-color: green;
+    text-align: center;
+    grid-column: 1;
+    grid-row: span 2;
+}

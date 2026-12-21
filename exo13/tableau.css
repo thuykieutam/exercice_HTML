@@ -1,0 +1,17 @@
+table{
+    border-collapse: collapse;
+    border: thick double purple 
+}
+caption{
+    color: purple;
+}
+td,th{
+    border: solid 1px black;
+}
+th{
+    background: rgb(73, 225, 245);
+}
+th{
+    background: grey;
+    font-style: oblique;
+}
