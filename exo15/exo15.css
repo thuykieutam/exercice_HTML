@@ -1,9 +1,0 @@
-label{
-    display: block;
-}
-fieldset:first-of-type{
-    background: rgb(190, 217, 240);
-}
-fieldset:last-of-type{
-    background: rgb(197, 197, 197);
-}
