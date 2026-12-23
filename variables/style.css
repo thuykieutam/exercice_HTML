@@ -1,0 +1,175 @@
+:root{
+    
+    --lightViolet:  #6d28d9 ;/*couleur texte et le top-border*/
+    --lightBloc: #f3f4f6;
+    --lightFond:  #ffffff;
+
+    --darkFond:  #000000;
+    --darkText : rgb(255, 132, 0);
+    --darkBloc : grey;
+
+
+    --space: 16px;        /* padding, margin et gap */
+    --space-large: 32px;  /* les grands espaces */
+
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background:var(--lightFond);
+  color: #1f2937;
+}
+
+a {
+  color: var(--lightViolet);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--lightViolet);
+  outline-offset: 3px;
+}
+
+.hero a:focus-visible {
+  outline-color:var(--lightFond);
+}
+
+.skip-link {
+  display: block;
+  padding: 8px var(--space);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space);
+  padding:var(--space);
+  background: var(--lightBloc);
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--lightViolet);
+}
+
+.nav {
+  display: flex;
+  gap:var(--space);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero {
+  margin: 16px;
+  padding:var(--space-large) var(--space);
+  border-radius: 12px;
+  text-align: center;
+  background:var(--lightViolet);
+  color:var(--lightFond);
+}
+
+.hero h1 {
+  margin: 0 0 var(--space);
+  font-size: 2rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 8px var(--space);
+  border-radius: 12px;
+  font-weight: 700;
+  background: var(--lightFond);
+  color:var(--lightViolet);
+}
+
+.artists {
+  padding: var(--space);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space);
+}
+
+.card {
+  padding: var(--space);
+  border-radius: 12px;
+  border-top: 6px solid var(--lightViolet);
+  background: var(--lightBloc);
+}
+
+.card h3 {
+  margin-top: 0;
+  color:var(--lightViolet);
+}
+
+.footer {
+  padding:var(--space);
+  text-align: center;
+  background: var(--lightBloc);
+}
+
+@media (min-width: 40em) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 64em) {
+  .hero {
+    margin: var(--space-large);
+    padding: 64px var(--space-large);
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .artists {
+    padding: var(--space-large);
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-large);
+  }
+
+@media (prefers-color-scheme: dark) {
+    .header{
+    background: var(--darkBloc);
+}
+    h1{
+    color: var(--darkText);
+}
+    body {
+        background-color: var(--darkFond);
+    }
+    .card{
+        background: var(--darkBloc);
+    }
+
+    h2{
+        color:var(--lightFond);
+    }
+
+    .grid{
+        color: var(--darkText);
+    }
+
+    .footer{
+        color: var(--darkText);
+        background: var(--darkBloc);
+    }
+ }
+}
+

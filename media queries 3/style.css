@@ -1,0 +1,85 @@
+
+
+
+body{
+    margin: 0;
+    background-color: rgba(97, 40, 97, 0.43);
+}
+
+header{
+    background-color: rgb(200, 245, 184);
+    padding-bottom: 5px;
+}
+header img{
+    width: 100%;
+}
+h1{
+    color: rgb(97, 40, 97);
+    text-align: center;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: rgb(200, 245, 184);
+    border: 1px solid rgb(51, 51, 51);
+    border-radius: 10px;
+    margin: 10px;
+}
+nav p{
+    background-color:rgb(97, 40, 97);
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    font-size: 12px;
+}
+
+
+article{
+    background-color: rgb(200, 245, 184);
+    border: 1px solid rgb(51, 51, 51);
+    border-radius: 10px;
+    margin: 20px;
+    padding: 5px;
+}
+article img{
+    width: 100%;
+}
+article p{
+    background-color: rgb(216, 248, 204);
+    padding: 5px;
+}
+
+
+.galerie{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(200, 245, 184);
+    border: 1px solid rgb(51, 51, 51);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 5px;
+}
+.galerie h2{
+    align-self: flex-start;
+}
+.galerie img{
+    width: 50%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgb(200, 245, 184);
+}
+footer p{
+    background-color:rgba(97, 40, 97, 0.43);
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    font-size: 12px;
+}
